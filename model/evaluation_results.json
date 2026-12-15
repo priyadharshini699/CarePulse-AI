@@ -1,0 +1,194 @@
+{
+  "dataset_rows": 200,
+  "train_rows": 160,
+  "test_rows": 40,
+  "cv_folds": 5,
+  "class_labels": [
+    "Failed",
+    "Paid",
+    "Pending"
+  ],
+  "best_model_name": "GradientBoostingClassifier",
+  "cv_comparison": [
+    {
+      "model_name": "DummyClassifier (Baseline)",
+      "is_baseline": true,
+      "cv_accuracy_mean": 0.3375,
+      "cv_accuracy_std": 0.012499999999999999,
+      "cv_precision_macro_mean": 0.1125,
+      "cv_recall_macro_mean": 0.3333333333333333,
+      "cv_f1_macro_mean": 0.1681801402731635,
+      "cv_f1_weighted_mean": 0.1704595791805094
+    },
+    {
+      "model_name": "LogisticRegression",
+      "is_baseline": false,
+      "cv_accuracy_mean": 0.325,
+      "cv_accuracy_std": 0.046770717334674264,
+      "cv_precision_macro_mean": 0.3141534391534392,
+      "cv_recall_macro_mean": 0.3224242424242424,
+      "cv_f1_macro_mean": 0.3144595183611202,
+      "cv_f1_weighted_mean": 0.3169217949765718
+    },
+    {
+      "model_name": "DecisionTreeClassifier",
+      "is_baseline": false,
+      "cv_accuracy_mean": 0.28125,
+      "cv_accuracy_std": 0.03952847075210474,
+      "cv_precision_macro_mean": 0.25547119547119546,
+      "cv_recall_macro_mean": 0.28363636363636363,
+      "cv_f1_macro_mean": 0.2554342989515266,
+      "cv_f1_weighted_mean": 0.25421984208227716
+    },
+    {
+      "model_name": "RandomForestClassifier",
+      "is_baseline": false,
+      "cv_accuracy_mean": 0.275,
+      "cv_accuracy_std": 0.0914296177395487,
+      "cv_precision_macro_mean": 0.2812315462315462,
+      "cv_recall_macro_mean": 0.27454545454545454,
+      "cv_f1_macro_mean": 0.27366516047280615,
+      "cv_f1_weighted_mean": 0.27473783147368924
+    },
+    {
+      "model_name": "GradientBoostingClassifier",
+      "is_baseline": false,
+      "cv_accuracy_mean": 0.325,
+      "cv_accuracy_std": 0.171846588560844,
+      "cv_precision_macro_mean": 0.32693528693528695,
+      "cv_recall_macro_mean": 0.32545454545454544,
+      "cv_f1_macro_mean": 0.32063183320620386,
+      "cv_f1_weighted_mean": 0.32163889683447755
+    },
+    {
+      "model_name": "SVC",
+      "is_baseline": false,
+      "cv_accuracy_mean": 0.325,
+      "cv_accuracy_std": 0.07551903733496608,
+      "cv_precision_macro_mean": 0.32780492898913954,
+      "cv_recall_macro_mean": 0.32181818181818184,
+      "cv_f1_macro_mean": 0.31564842864003806,
+      "cv_f1_weighted_mean": 0.31797771981281703
+    }
+  ],
+  "baseline_test_metrics": {
+    "accuracy": 0.35,
+    "precision_macro": 0.11666666666666665,
+    "precision_weighted": 0.12249999999999998,
+    "recall_macro": 0.3333333333333333,
+    "recall_weighted": 0.35,
+    "f1_macro": 0.1728395061728395,
+    "f1_weighted": 0.18148148148148147,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        13
+      ],
+      [
+        0,
+        0,
+        13
+      ],
+      [
+        0,
+        0,
+        14
+      ]
+    ],
+    "classification_report": {
+      "Failed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "Paid": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "Pending": {
+        "precision": 0.35,
+        "recall": 1.0,
+        "f1-score": 0.5185185185185185,
+        "support": 14.0
+      },
+      "accuracy": 0.35,
+      "macro avg": {
+        "precision": 0.11666666666666665,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.1728395061728395,
+        "support": 40.0
+      },
+      "weighted avg": {
+        "precision": 0.12249999999999998,
+        "recall": 0.35,
+        "f1-score": 0.18148148148148147,
+        "support": 40.0
+      }
+    }
+  },
+  "best_model_test_metrics": {
+    "accuracy": 0.3,
+    "precision_macro": 0.2994047619047619,
+    "precision_weighted": 0.2990625,
+    "recall_macro": 0.30036630036630035,
+    "recall_weighted": 0.3,
+    "f1_macro": 0.2971371457128579,
+    "f1_weighted": 0.29685157421289354,
+    "confusion_matrix": [
+      [
+        5,
+        4,
+        4
+      ],
+      [
+        4,
+        3,
+        6
+      ],
+      [
+        7,
+        3,
+        4
+      ]
+    ],
+    "classification_report": {
+      "Failed": {
+        "precision": 0.3125,
+        "recall": 0.38461538461538464,
+        "f1-score": 0.3448275862068966,
+        "support": 13.0
+      },
+      "Paid": {
+        "precision": 0.3,
+        "recall": 0.23076923076923078,
+        "f1-score": 0.2608695652173913,
+        "support": 13.0
+      },
+      "Pending": {
+        "precision": 0.2857142857142857,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.2857142857142857,
+        "support": 14.0
+      },
+      "accuracy": 0.3,
+      "macro avg": {
+        "precision": 0.2994047619047619,
+        "recall": 0.30036630036630035,
+        "f1-score": 0.2971371457128579,
+        "support": 40.0
+      },
+      "weighted avg": {
+        "precision": 0.2990625,
+        "recall": 0.3,
+        "f1-score": 0.29685157421289354,
+        "support": 40.0
+      }
+    }
+  },
+  "is_reliable": false,
+  "reliability_note": "WARNING - Low Predictive Reliability: The winning model performs near the DummyClassifier baseline (Test Accuracy: 0.300 vs Baseline: 0.350; Test Macro F1: 0.297). With only 200 records and weak signal between pre-checkout features and payment_status, this model is NOT reliable for real-world financial or clinical decision-making."
+}

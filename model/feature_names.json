@@ -1,0 +1,142 @@
+{
+  "target": "payment_status",
+  "target_classes": [
+    "Failed",
+    "Paid",
+    "Pending"
+  ],
+  "prediction_time_definition": "Pre-Checkout / Bill Generation Time: prediction occurs after the appointment and treatment are recorded and the bill amount is generated, but BEFORE the patient selects a payment method or attempts payment.",
+  "excluded_features_notes": {
+    "payment_method": "Excluded: chosen at checkout/payment time, not guaranteed prior to payment attempt.",
+    "cost": "Excluded: identical to billing.amount across all records (redundant).",
+    "treatment_date": "Excluded: identical to billing.bill_date across all records (redundant).",
+    "appointment_date": "Excluded: identical to billing.bill_date across all records (redundant)."
+  },
+  "numerical_features": [
+    "amount",
+    "years_experience",
+    "patient_age_at_visit",
+    "patient_tenure_days",
+    "bill_month",
+    "bill_dayofweek",
+    "appointment_hour"
+  ],
+  "categorical_features": [
+    "treatment_type",
+    "description",
+    "reason_for_visit",
+    "status",
+    "specialization",
+    "hospital_branch",
+    "gender",
+    "insurance_provider"
+  ],
+  "all_features": [
+    "amount",
+    "years_experience",
+    "patient_age_at_visit",
+    "patient_tenure_days",
+    "bill_month",
+    "bill_dayofweek",
+    "appointment_hour",
+    "treatment_type",
+    "description",
+    "reason_for_visit",
+    "status",
+    "specialization",
+    "hospital_branch",
+    "gender",
+    "insurance_provider"
+  ],
+  "numerical_bounds": {
+    "amount": {
+      "min": 534.03,
+      "max": 4973.63,
+      "mean": 2756.25,
+      "median": 2828.16
+    },
+    "years_experience": {
+      "min": 5.0,
+      "max": 28.0,
+      "mean": 21.52,
+      "median": 23.0
+    },
+    "patient_age_at_visit": {
+      "min": 17.7,
+      "max": 73.5,
+      "mean": 40.69,
+      "median": 36.45
+    },
+    "patient_tenure_days": {
+      "min": -241.0,
+      "max": 1013.0,
+      "mean": 387.86,
+      "median": 393.0
+    },
+    "bill_month": {
+      "min": 1.0,
+      "max": 12.0,
+      "mean": 6.05,
+      "median": 6.0
+    },
+    "bill_dayofweek": {
+      "min": 0.0,
+      "max": 6.0,
+      "mean": 2.79,
+      "median": 2.5
+    },
+    "appointment_hour": {
+      "min": 8.0,
+      "max": 17.0,
+      "mean": 12.59,
+      "median": 13.0
+    }
+  },
+  "categorical_options": {
+    "treatment_type": [
+      "Chemotherapy",
+      "ECG",
+      "MRI",
+      "Physiotherapy",
+      "X-Ray"
+    ],
+    "description": [
+      "Advanced protocol",
+      "Basic screening",
+      "Standard procedure"
+    ],
+    "reason_for_visit": [
+      "Checkup",
+      "Consultation",
+      "Emergency",
+      "Follow-up",
+      "Therapy"
+    ],
+    "status": [
+      "Cancelled",
+      "Completed",
+      "No-show",
+      "Scheduled"
+    ],
+    "specialization": [
+      "Dermatology",
+      "Oncology",
+      "Pediatrics"
+    ],
+    "hospital_branch": [
+      "Central Hospital",
+      "Eastside Clinic",
+      "Westside Clinic"
+    ],
+    "gender": [
+      "F",
+      "M"
+    ],
+    "insurance_provider": [
+      "HealthIndia",
+      "MedCare Plus",
+      "PulseSecure",
+      "WellnessCorp"
+    ]
+  }
+}
